@@ -1,4 +1,4 @@
-﻿# Othello  JavaFX
+﻿# Othello - JavaFX
 
 Othello game application developed in Java/JavaFX as part of the ATLG3 course at HE2B ESI (2019-2020)
 
