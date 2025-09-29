@@ -50,3 +50,12 @@ java --module-path /path/to/javafx-sdk/lib --add-modules javafx.controls,javafx.
 ## Usage
 
 After building and running, follow the on-screen instructions to play Othello.
+
+## Disclaimer
+This repository was created as part of coursework. Some files (such as starter code, assignments, resources) were provided by the instructor or belong to third parties. All rights to these materials remain with their original authors and/or copyright holders.
+
+My own contributions in this repository are shared under the MIT License. Files provided by instructors, external authors, or third parties are **not** covered by this license.
+
+### Instructor-provided Materials
+
+This repository does not include any materials provided by the instructor, except for the assignment itself.
